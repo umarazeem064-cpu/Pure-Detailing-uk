@@ -1,0 +1,6 @@
+{
+  "name": "Apex Mobile Detailing UK",
+  "description": "Showroom-quality mobile car valeting and detailing delivered straight to your home or workplace driveway across the UK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

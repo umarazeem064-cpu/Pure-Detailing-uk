@@ -1,0 +1,1590 @@
+<!doctype html>
+<html lang="en-GB" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apex Mobile Detailing UK — Showroom Car Valeting Delivered to Your Driveway</title>
+    <meta
+      name="description"
+      content="Showroom-quality mobile car valeting and detailing delivered straight to your home or workplace driveway across the UK. Self-contained van with pure water and power."
+    />
+    <meta property="og:title" content="Apex Mobile Detailing UK — Mobile Car Valeting & Detailing" />
+    <meta
+      property="og:description"
+      content="Professional interior & exterior mobile valeting delivered to your driveway. Own water & power, fully insured, instant WhatsApp quotes."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Plus Jakarta Sans & DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+              sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      :root {
+        --brand-primary: #1D4ED8;
+        --brand-primary-hover: #1E40AF;
+        --brand-primary-soft: #EFF6FF;
+        --brand-primary-border: #BFDBFE;
+        --brand-primary-text: #1D4ED8;
+        --brand-ring: rgba(29, 78, 216, 0.2);
+      }
+
+      body {
+        font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+        background-color: #FFFFFF;
+        color: #0F172A;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      h1, h2, h3, h4, .font-display {
+        font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      }
+
+      .brand-bg {
+        background-color: var(--brand-primary);
+        transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .brand-bg:hover {
+        background-color: var(--brand-primary-hover);
+      }
+
+      .brand-soft-bg {
+        background-color: var(--brand-primary-soft);
+      }
+
+      .brand-text {
+        color: var(--brand-primary-text);
+      }
+
+      .brand-border {
+        border-color: var(--brand-primary);
+      }
+
+      .brand-soft-border {
+        border-color: var(--brand-primary-border);
+      }
+
+      .brand-focus:focus-visible,
+      input:focus-visible,
+      select:focus-visible,
+      textarea:focus-visible,
+      button:focus-visible,
+      a:focus-visible {
+        outline: 2px solid var(--brand-primary);
+        outline-offset: 2px;
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      .swatch-btn {
+        transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .swatch-btn[aria-pressed="true"] {
+        transform: scale(1.1);
+        box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 4px #0F172A;
+      }
+
+      .showcase-img {
+        transition: transform 420ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .showcase-card:hover .showcase-img {
+        transform: scale(1.03);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .showcase-img,
+        .brand-bg,
+        .swatch-btn {
+          transition: none !important;
+        }
+        .showcase-card:hover .showcase-img {
+          transform: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-white text-slate-900 selection:bg-slate-900 selection:text-white">
+    <!-- 1. TOP TRUST STRIP (Non-sticky to preserve clean mobile viewport space) -->
+    <div class="bg-slate-50 border-b border-slate-200 text-slate-700 text-xs sm:text-[13px] font-medium">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-center">
+        <span>Fully Mobile — We Come to Your Home or Workplace</span>
+        <span class="hidden sm:inline text-slate-300" aria-hidden="true">|</span>
+        <span>Self-Contained Van (Own Water &amp; Power)</span>
+        <span class="hidden sm:inline text-slate-300" aria-hidden="true">|</span>
+        <span>Fully Insured</span>
+      </div>
+    </div>
+
+    <!-- 2. STICKY NAVIGATION BAR -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4 lg:gap-8">
+        <!-- Zone 1: Brand Wordmark -->
+        <a
+          href="#top"
+          class="font-display text-base sm:text-lg font-extrabold tracking-tight text-slate-900 whitespace-nowrap shrink-0 flex items-center gap-2.5"
+        >
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg brand-bg text-white shrink-0" aria-hidden="true">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
+              <circle cx="7" cy="17" r="2" />
+              <path d="M9 17h6" />
+              <circle cx="17" cy="17" r="2" />
+            </svg>
+          </span>
+          <span data-config="business-name">Apex Mobile Detailing UK</span>
+        </a>
+
+        <!-- Zone 2: Clean Single-Line Nav Links -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600">
+          <a href="#packages" class="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 py-1">Packages</a>
+          <a href="#services" class="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 py-1">Services</a>
+          <a href="#gallery" class="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 py-1">Gallery</a>
+          <a href="#reviews" class="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 py-1">Reviews</a>
+          <a href="#book-now" class="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 py-1">Book Now</a>
+        </nav>
+
+        <!-- Zone 3: Theme Color Switcher + WhatsApp Primary Action -->
+        <div class="flex items-center gap-3 sm:gap-4 shrink-0">
+          <!-- Live Theme Swatch Switcher -->
+          <div
+            class="hidden sm:flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-slate-50 border border-slate-200"
+            role="group"
+            aria-label="Brand theme colour switcher"
+          >
+            <span class="text-[11px] font-medium text-slate-500 whitespace-nowrap mr-0.5 hidden xl:inline">Theme</span>
+            <button
+              type="button"
+              data-theme-btn="cobalt"
+              aria-label="Electric Cobalt Blue theme"
+              aria-pressed="true"
+              title="Electric Cobalt Blue"
+              class="swatch-btn w-4 h-4 rounded-full bg-[#1D4ED8] cursor-pointer"
+            ></button>
+            <button
+              type="button"
+              data-theme-btn="emerald"
+              aria-label="Emerald Racing Green theme"
+              aria-pressed="false"
+              title="Emerald Racing Green"
+              class="swatch-btn w-4 h-4 rounded-full bg-[#047857] cursor-pointer"
+            ></button>
+            <button
+              type="button"
+              data-theme-btn="crimson"
+              aria-label="Crimson Sport Red theme"
+              aria-pressed="false"
+              title="Crimson Sport Red"
+              class="swatch-btn w-4 h-4 rounded-full bg-[#BE123C] cursor-pointer"
+            ></button>
+            <button
+              type="button"
+              data-theme-btn="obsidian"
+              aria-label="Sleek Obsidian Charcoal theme"
+              aria-pressed="false"
+              title="Sleek Obsidian Charcoal"
+              class="swatch-btn w-4 h-4 rounded-full bg-[#1E293B] cursor-pointer"
+            ></button>
+          </div>
+
+          <!-- Green WhatsApp Quote CTA -->
+          <a
+            href="#"
+            data-whatsapp-default
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-3.5 sm:px-4 py-2 min-h-[40px] rounded-lg bg-[#15803D] hover:bg-[#166534] text-white text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap shrink-0 shadow-sm"
+          >
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.109.938 2.266.078.156.125.344.016.547-.094.203-.156.328-.313.5-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.313.156.531.234.609.375.078.141.078.813-.172 1.516z" />
+            </svg>
+            <span>WhatsApp Quote</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-nav-panel"
+            aria-label="Open navigation menu"
+            class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50"
+          >
+            <svg id="menu-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M6 6l12 12M18 6l-12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu (hidden by default) -->
+      <div id="mobile-nav-panel" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-4">
+        <nav aria-label="Mobile navigation" class="flex flex-col space-y-1">
+          <a href="#packages" class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Packages</a>
+          <a href="#services" class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Services</a>
+          <a href="#gallery" class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Gallery</a>
+          <a href="#reviews" class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Reviews</a>
+          <a href="#book-now" class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Book Now</a>
+        </nav>
+
+        <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+          <span class="text-xs font-medium text-slate-500">Preview Theme Colour</span>
+          <div class="flex items-center gap-2.5" role="group" aria-label="Mobile brand theme colour switcher">
+            <button type="button" data-theme-btn="cobalt" aria-label="Electric Cobalt Blue theme" aria-pressed="true" class="swatch-btn w-5 h-5 rounded-full bg-[#1D4ED8]"></button>
+            <button type="button" data-theme-btn="emerald" aria-label="Emerald Racing Green theme" aria-pressed="false" class="swatch-btn w-5 h-5 rounded-full bg-[#047857]"></button>
+            <button type="button" data-theme-btn="crimson" aria-label="Crimson Sport Red theme" aria-pressed="false" class="swatch-btn w-5 h-5 rounded-full bg-[#BE123C]"></button>
+            <button type="button" data-theme-btn="obsidian" aria-label="Sleek Obsidian Charcoal theme" aria-pressed="false" class="swatch-btn w-5 h-5 rounded-full bg-[#1E293B]"></button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- 3. HERO SECTION -->
+      <section class="bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+            <!-- Left Column: Proposition & Primary Action -->
+            <div class="lg:col-span-6 flex flex-col justify-center">
+              <!-- Unboxed Kicker (Zero-Pill Discipline) -->
+              <div class="flex items-center gap-2.5 mb-5">
+                <div class="flex items-center gap-0.5 text-amber-500" aria-hidden="true">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                </div>
+                <span class="text-sm font-semibold brand-text">5-Star Rated Mobile Valeting &amp; Detailing</span>
+              </div>
+
+              <h1
+                class="font-display font-extrabold tracking-tight text-slate-900 leading-[1.1] max-w-2xl"
+                style="font-size: clamp(2.15rem, 3.8vw, 3.35rem); text-wrap: balance;"
+              >
+                Showroom-Quality Car Detailing Delivered Straight to Your Driveway
+              </h1>
+
+              <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+                Professional interior &amp; exterior mobile valeting across
+                <span class="font-semibold text-slate-800" data-config="city-area">Guildford, Surrey &amp; Surrounding Areas</span>.
+                No queues, no hassle—we bring our own spot-free water and electricity.
+              </p>
+
+              <!-- Two CTAs -->
+              <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+                <a
+                  href="#"
+                  data-whatsapp-default
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="brand-bg inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[48px] rounded-xl text-white font-semibold text-base shadow-sm whitespace-nowrap shrink-0"
+                >
+                  <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.109.938 2.266.078.156.125.344.016.547-.094.203-.156.328-.313.5-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.313.156.531.234.609.375.078.141.078.813-.172 1.516z" />
+                  </svg>
+                  <span>Book on WhatsApp</span>
+                </a>
+                <a
+                  href="#packages"
+                  class="inline-flex items-center justify-center px-6 py-3.5 min-h-[48px] rounded-xl bg-white border border-slate-300 hover:border-slate-400 hover:bg-slate-50 text-slate-900 font-semibold text-base transition-colors whitespace-nowrap shrink-0"
+                >
+                  View Valet Packages
+                </a>
+              </div>
+
+              <!-- Trust Highlights (Clean inline list, zero pills) -->
+              <div class="mt-8 pt-6 border-t border-slate-200 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm font-medium text-slate-700">
+                <div class="flex items-center gap-2">
+                  <svg class="w-4 h-4 brand-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg>
+                  <span>Spot-Free Pure Water</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <svg class="w-4 h-4 brand-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg>
+                  <span>Safe pH-Neutral Products</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <svg class="w-4 h-4 brand-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg>
+                  <span>Same-Week Slots Available</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Dominant 16:9 / Full-Height Visual Carrier -->
+            <div class="lg:col-span-6 flex">
+              <div class="relative w-full min-h-[280px] sm:min-h-[360px] lg:min-h-[460px] rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">
+                <img
+                  src="/src/assets/images/hero_detailing_driveway_1796637838821.jpg"
+                  alt="Freshly detailed metallic Range Rover parked on a UK brick residential driveway with mirror-like gloss"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover lg:h-full"
+                  onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                />
+                <!-- Fallback container if image fails -->
+                <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-8 text-center bg-gradient-to-br from-slate-100 to-slate-200 text-slate-600">
+                  <svg class="w-12 h-12 mb-3 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
+                    <circle cx="7" cy="17" r="2" />
+                    <circle cx="17" cy="17" r="2" />
+                  </svg>
+                  <p class="font-display font-bold text-slate-800">Mobile Driveway Valeting</p>
+                  <p class="text-sm text-slate-500 mt-1">Self-contained pure water &amp; power unit</p>
+                </div>
+
+                <!-- Measured contrast scrim at bottom -->
+                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/80 via-slate-950/35 to-transparent p-5 sm:p-6">
+                  <div class="flex flex-wrap items-center justify-between gap-2 text-white">
+                    <p class="text-sm font-semibold">Self-Contained Mobile Van · Zero Tap or Socket Needed</p>
+                    <span class="text-xs text-slate-200 tabular-nums">Mon–Sun · 8am–7pm</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. VALETING & DETAILING PACKAGES (GBP £) -->
+      <section id="packages" class="bg-slate-50 py-16 sm:py-20 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="text-sm font-semibold brand-text">Transparent UK Pricing</p>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900" style="text-wrap: balance;">
+              Valeting &amp; Detailing Packages
+            </h2>
+            <p class="mt-3 text-base text-slate-600 leading-relaxed">
+              Fixed starting prices for hatchbacks and saloons; larger 4x4s, SUVs and MPVs are quoted upfront before we arrive.
+            </p>
+          </div>
+
+          <!-- Packages Grid (Populated cleanly from CONFIG.PACKAGES) -->
+          <div id="packages-grid" class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch">
+            <!-- Rendered by JS from CONFIG -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. ADD-ON SPECIALIST SERVICES -->
+      <section id="services" class="bg-white py-16 sm:py-20 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="max-w-2xl">
+              <p class="text-sm font-semibold brand-text">Targeted Treatments</p>
+              <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900" style="text-wrap: balance;">
+                Add-On Specialist Services
+              </h2>
+              <p class="mt-3 text-base text-slate-600">
+                Pair any specialist restoration or deep-sanitisation treatment with your valet, or select one directly for your booking quote.
+              </p>
+            </div>
+            <a
+              href="#book-now"
+              class="text-sm font-semibold brand-text hover:underline whitespace-nowrap shrink-0"
+            >
+              Add to instant quote &rarr;
+            </a>
+          </div>
+
+          <!-- Add-Ons Grid (Populated cleanly from CONFIG.ADDONS) -->
+          <div id="addons-grid" class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <!-- Rendered by JS from CONFIG -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. WHY CHOOSE US (4 CLEAN CARDS) -->
+      <section class="bg-slate-50 py-16 sm:py-20 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="text-sm font-semibold brand-text">Built Around Convenience &amp; Paint Safety</p>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900" style="text-wrap: balance;">
+              Why Drivers Choose <span data-config="business-name">Apex Mobile Detailing UK</span>
+            </h2>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <article class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl brand-soft-bg brand-text">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M10 17h4V5H2v12h3" />
+                      <path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5" />
+                      <circle cx="7.5" cy="17.5" r="2.5" />
+                      <circle cx="17.5" cy="17.5" r="2.5" />
+                    </svg>
+                  </span>
+                  <span class="text-xs font-semibold text-slate-400 tabular-nums">01</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-slate-900">Fully Equipped Mobile Van</h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                  On-board de-ionised pure water tank and quiet power generation—no trailing extension leads or outside tap needed.
+                </p>
+              </div>
+            </article>
+
+            <article class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl brand-soft-bg brand-text">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                    </svg>
+                  </span>
+                  <span class="text-xs font-semibold text-slate-400 tabular-nums">02</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-slate-900">Scratch-Safe Two-Bucket Wash</h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                  Pre-wash snow foam, grit-guarded two-bucket contact wash, and plush microfibre drying to prevent swirl marks.
+                </p>
+              </div>
+            </article>
+
+            <article class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl brand-soft-bg brand-text">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                  </span>
+                  <span class="text-xs font-semibold text-slate-400 tabular-nums">03</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-slate-900">Fully Insured &amp; Trained Detailers</h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                  Comprehensive public liability and motor trade insurance covering prestige, lease, EV, and everyday vehicles.
+                </p>
+              </div>
+            </article>
+
+            <article class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl brand-soft-bg brand-text">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                      <line x1="16" x2="16" y1="2" y2="6" />
+                      <line x1="8" x2="8" y1="2" y2="6" />
+                      <line x1="3" x2="21" y1="10" y2="10" />
+                      <path d="m9 16 2 2 4-4" />
+                    </svg>
+                  </span>
+                  <span class="text-xs font-semibold text-slate-400 tabular-nums">04</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-slate-900">Easy WhatsApp Booking &amp; Slots</h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                  Fast quotes in minutes and flexible 7-day appointment slots at your home driveway or office car park.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. RECENT WORK SHOWCASE -->
+      <section id="gallery" class="bg-white py-16 sm:py-20 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="text-sm font-semibold brand-text">Recent Results</p>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900" style="text-wrap: balance;">
+              Before &amp; After Driveway Showcase
+            </h2>
+            <p class="mt-3 text-base text-slate-600">
+              Real standards across daily commuters, family SUVs, and performance vehicles across our UK service area.
+            </p>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+            <!-- Showcase Card 1 -->
+            <article class="showcase-card rounded-2xl border border-slate-200 overflow-hidden bg-white">
+              <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden">
+                <img
+                  src="/src/assets/images/showcase_rangerover_valet_1796637838379.jpg"
+                  alt="Range Rover cabin after full interior leather conditioning and carpet extraction"
+                  referrerpolicy="no-referrer"
+                  class="showcase-img w-full h-full object-cover"
+                  onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-slate-100 text-slate-500">
+                  <span class="text-sm font-semibold text-slate-700">Range Rover Interior &amp; Exterior Valet</span>
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center gap-2 text-xs text-slate-500 font-medium">
+                  <span>Full Valet</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Leather Conditioning &amp; Extraction</span>
+                </div>
+                <h3 class="mt-1.5 font-display text-lg font-bold text-slate-900">
+                  Range Rover Full Interior &amp; Exterior Valet
+                </h3>
+                <p class="mt-1.5 text-sm text-slate-600">
+                  Muddy family cabin steam-sanitised, carpets hot-water extracted, and perforated leather restored to an OEM matte finish.
+                </p>
+              </div>
+            </article>
+
+            <!-- Showcase Card 2 -->
+            <article class="showcase-card rounded-2xl border border-slate-200 overflow-hidden bg-white">
+              <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden">
+                <img
+                  src="/src/assets/images/showcase_bmw_paint_gloss_1796637839435.jpg"
+                  alt="BMW M-Sport coupe showing deep paint reflection and ceramic water beading"
+                  referrerpolicy="no-referrer"
+                  class="showcase-img w-full h-full object-cover"
+                  onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-slate-100 text-slate-500">
+                  <span class="text-sm font-semibold text-slate-700">BMW M-Sport Paint Gloss Enhancement</span>
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center gap-2 text-xs text-slate-500 font-medium">
+                  <span>Paint Enhancement</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>12-Month Ceramic Sealant</span>
+                </div>
+                <h3 class="mt-1.5 font-display text-lg font-bold text-slate-900">
+                  BMW M-Sport Paint Gloss Enhancement
+                </h3>
+                <p class="mt-1.5 text-sm text-slate-600">
+                  Full chemical iron &amp; tar decontamination, clay bar pass, single-stage machine polish, and hydrophobic SiO2 protection.
+                </p>
+              </div>
+            </article>
+
+            <!-- Showcase Card 3 -->
+            <article class="showcase-card rounded-2xl border border-slate-200 overflow-hidden bg-white">
+              <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden">
+                <img
+                  src="/src/assets/images/showcase_wheel_foam_wash_1796637839155.jpg"
+                  alt="pH-neutral snow foam deep clean on diamond-cut alloy wheel and performance brake caliper"
+                  referrerpolicy="no-referrer"
+                  class="showcase-img w-full h-full object-cover"
+                  onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-slate-100 text-slate-500">
+                  <span class="text-sm font-semibold text-slate-700">Diamond-Cut Alloy &amp; Arch Deep Clean</span>
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center gap-2 text-xs text-slate-500 font-medium">
+                  <span>Mini &amp; Full Valet Standard</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>pH-Neutral Safe Care</span>
+                </div>
+                <h3 class="mt-1.5 font-display text-lg font-bold text-slate-900">
+                  Alloy Wheel Barrel &amp; Caliper Decontamination
+                </h3>
+                <p class="mt-1.5 text-sm text-slate-600">
+                  Acid-free fallout remover and soft wool wheel brushes safely clear baked-on brake dust from diamond-cut rims and calipers.
+                </p>
+              </div>
+            </article>
+
+            <!-- Showcase Card 4 -->
+            <article class="showcase-card rounded-2xl border border-slate-200 overflow-hidden bg-white">
+              <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden">
+                <img
+                  src="/src/assets/images/showcase_engine_headlight_1796637840260.jpg"
+                  alt="Detailed engine bay with matte plastic dressing and crystal-clear restored headlight lens"
+                  referrerpolicy="no-referrer"
+                  class="showcase-img w-full h-full object-cover"
+                  onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-slate-100 text-slate-500">
+                  <span class="text-sm font-semibold text-slate-700">Engine Bay Detail &amp; Headlight Restoration</span>
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center gap-2 text-xs text-slate-500 font-medium">
+                  <span>Specialist Add-Ons</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>UV Sealed Finish</span>
+                </div>
+                <h3 class="mt-1.5 font-display text-lg font-bold text-slate-900">
+                  Engine Bay Detail &amp; Headlight Clarity
+                </h3>
+                <p class="mt-1.5 text-sm text-slate-600">
+                  Safe low-pressure citrus degrease and non-greasy trim dressing under the bonnet paired with crystal-clear UV-coated lenses.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. CUSTOMER REVIEWS (UK STYLE) -->
+      <section id="reviews" class="bg-slate-50 py-16 sm:py-20 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="max-w-2xl">
+              <p class="text-sm font-semibold brand-text">Verified Local Feedback</p>
+              <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900" style="text-wrap: balance;">
+                Trusted by UK Drivers on Their Driveways
+              </h2>
+            </div>
+            <p class="text-sm font-medium text-slate-600 tabular-nums">
+              5.0 Average Rating &middot; 100% Mobile Service
+            </p>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+            <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <div class="flex items-center gap-0.5 text-amber-500" aria-label="5 out of 5 stars">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  </div>
+                  <span class="text-xs text-slate-400 font-medium">Full Valet</span>
+                </div>
+                <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed">
+                  "Booked via WhatsApp on Wednesday morning and they arrived right on time at 9am on Friday. Completely self-contained—didn't need our tap or electrics—and our Audi Q5 looked genuinely showroom-fresh after winter motorway driving."
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-slate-100">
+                <p class="font-display text-sm font-bold text-slate-900">Oliver Bennett</p>
+                <p class="text-xs text-slate-500 mt-0.5">Audi Q5 &middot; Guildford</p>
+              </div>
+            </article>
+
+            <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <div class="flex items-center gap-0.5 text-amber-500" aria-label="5 out of 5 stars">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  </div>
+                  <span class="text-xs text-slate-400 font-medium">Paint Enhancement</span>
+                </div>
+                <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed">
+                  "Had the Paint Enhancement &amp; Ceramic Sealant done outside my office while I worked. The swirl marks on my black Golf GTI are gone and rainwater just sheets straight off the bonnet now. Worth every penny."
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-slate-100">
+                <p class="font-display text-sm font-bold text-slate-900">Priya Patel</p>
+                <p class="text-xs text-slate-500 mt-0.5">VW Golf GTI &middot; Woking</p>
+              </div>
+            </article>
+
+            <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <div class="flex items-center gap-0.5 text-amber-500" aria-label="5 out of 5 stars">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  </div>
+                  <span class="text-xs text-slate-400 font-medium">Full Valet + Pet Hair</span>
+                </div>
+                <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed">
+                  "Two spaniels meant the boot of our estate was covered in embedded hair. They spent ages getting every last strand out, dressed the plastics properly with zero greasy shine, and left the driveway spotless."
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-slate-100">
+                <p class="font-display text-sm font-bold text-slate-900">Callum Henderson</p>
+                <p class="text-xs text-slate-500 mt-0.5">Volvo V60 &middot; Farnham</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. INTERACTIVE INSTANT QUOTE & BOOKING FORM -->
+      <section id="book-now" class="bg-white py-16 sm:py-20 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <!-- Left Column: Live Quote Summary & Booking Process -->
+            <div class="lg:col-span-5">
+              <p class="text-sm font-semibold brand-text">Book in Under 60 Seconds</p>
+              <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900" style="text-wrap: balance;">
+                Instant Quote &amp; Driveway Booking
+              </h2>
+              <p class="mt-4 text-base text-slate-600 leading-relaxed">
+                Enter your vehicle and postcode to open a pre-filled WhatsApp message. We'll confirm your exact price and available arrival window within minutes.
+              </p>
+
+              <!-- Live Estimate Card -->
+              <div class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-6">
+                <div class="flex items-center justify-between border-b border-slate-200 pb-4">
+                  <span class="text-sm font-semibold text-slate-700">Estimated Starting Total</span>
+                  <span id="quote-total-display" class="font-display text-2xl font-extrabold text-slate-900 tabular-nums">From &pound;85</span>
+                </div>
+                <div id="quote-breakdown" class="mt-4 space-y-2 text-sm text-slate-600">
+                  <!-- Populated dynamically by JS -->
+                </div>
+                <p class="mt-4 pt-3 border-t border-slate-200 text-xs text-slate-500">
+                  No upfront payment required for standard valets. Pay by card, contactless, or bank transfer once you've inspected the finish.
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Column: Validated Booking Form -->
+            <div class="lg:col-span-7">
+              <form id="booking-form" novalidate class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="full-name" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                      Full Name <span class="text-rose-600" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      id="full-name"
+                      name="fullName"
+                      type="text"
+                      required
+                      autocomplete="name"
+                      placeholder="e.g. James Thornton"
+                      class="w-full px-4 py-2.5 min-h-[44px] rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 bg-white"
+                    />
+                    <p id="error-full-name" class="hidden mt-1.5 text-xs font-medium text-rose-700">Please enter your full name.</p>
+                  </div>
+
+                  <div>
+                    <label for="car-model" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                      Car Make &amp; Model <span class="text-rose-600" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      id="car-model"
+                      name="carModel"
+                      type="text"
+                      required
+                      placeholder="e.g. Audi A3, Ford Transit"
+                      class="w-full px-4 py-2.5 min-h-[44px] rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 bg-white"
+                    />
+                    <p id="error-car-model" class="hidden mt-1.5 text-xs font-medium text-rose-700">Please enter your vehicle make and model.</p>
+                  </div>
+
+                  <div>
+                    <label for="postcode" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                      Postcode / Area <span class="text-rose-600" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      id="postcode"
+                      name="postcode"
+                      type="text"
+                      required
+                      autocomplete="postal-code"
+                      placeholder="e.g. GU1 4AA / Guildford"
+                      class="w-full px-4 py-2.5 min-h-[44px] rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 bg-white"
+                    />
+                    <p id="error-postcode" class="hidden mt-1.5 text-xs font-medium text-rose-700">Please enter your UK postcode or town.</p>
+                  </div>
+
+                  <div>
+                    <label for="preferred-day" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                      Preferred Day <span class="text-rose-600" aria-hidden="true">*</span>
+                    </label>
+                    <select
+                      id="preferred-day"
+                      name="preferredDay"
+                      class="w-full px-4 py-2.5 min-h-[44px] rounded-xl border border-slate-300 text-sm text-slate-900 bg-white"
+                    >
+                      <option value="Next Available Slot">Next Available Slot</option>
+                      <option value="Tomorrow Morning (8am–12pm)">Tomorrow Morning (8am–12pm)</option>
+                      <option value="Tomorrow Afternoon (12pm–5pm)">Tomorrow Afternoon (12pm–5pm)</option>
+                      <option value="This Week (Weekday)">This Week (Weekday)</option>
+                      <option value="This Weekend (Sat / Sun)">This Weekend (Sat / Sun)</option>
+                    </select>
+                  </div>
+
+                  <div class="sm:col-span-2">
+                    <label for="package-select" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                      Package Selection
+                    </label>
+                    <select
+                      id="package-select"
+                      name="packageId"
+                      class="w-full px-4 py-2.5 min-h-[44px] rounded-xl border border-slate-300 text-sm font-medium text-slate-900 bg-white"
+                    >
+                      <!-- Populated dynamically from CONFIG.PACKAGES -->
+                    </select>
+                  </div>
+
+                  <div class="sm:col-span-2">
+                    <span class="block text-sm font-semibold text-slate-800 mb-2">
+                      Optional Specialist Add-Ons
+                    </span>
+                    <div id="addon-checkboxes" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                      <!-- Populated dynamically from CONFIG.ADDONS -->
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-5 border-t border-slate-100">
+                  <button
+                    type="submit"
+                    class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[48px] rounded-xl bg-[#15803D] hover:bg-[#166534] text-white font-semibold text-base transition-colors cursor-pointer shadow-sm"
+                  >
+                    <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.109.938 2.266.078.156.125.344.016.547-.094.203-.156.328-.313.5-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.313.156.531.234.609.375.078.141.078.813-.172 1.516z" />
+                    </svg>
+                    <span>Send Booking Request via WhatsApp</span>
+                  </button>
+                </div>
+
+                <!-- Immediate Submission Feedback Banner -->
+                <div id="booking-confirmation" class="hidden mt-5 rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-950">
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                      <p class="font-semibold">WhatsApp quote message prepared</p>
+                      <p class="text-xs text-emerald-800 mt-0.5">If WhatsApp didn't open automatically, tap the link below or copy the message.</p>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                      <a
+                        id="direct-whatsapp-link"
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="px-3.5 py-2 rounded-lg bg-[#15803D] hover:bg-[#166534] text-white text-xs font-semibold whitespace-nowrap"
+                      >
+                        Open WhatsApp
+                      </a>
+                      <button
+                        id="copy-quote-btn"
+                        type="button"
+                        class="px-3.5 py-2 rounded-lg bg-white border border-emerald-300 hover:bg-emerald-100 text-emerald-900 text-xs font-semibold whitespace-nowrap cursor-pointer"
+                      >
+                        Copy Text
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 10. COVERAGE AREA & FOOTER -->
+    <footer class="bg-slate-900 text-slate-300 pt-14 pb-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+          <!-- Brand & Hours -->
+          <div class="md:col-span-5">
+            <a href="#top" class="font-display text-lg font-extrabold tracking-tight text-white inline-flex items-center gap-2.5">
+              <span data-config="business-name">Apex Mobile Detailing UK</span>
+            </a>
+            <p class="mt-3 text-sm text-slate-400 leading-relaxed max-w-sm">
+              Self-contained mobile car valeting &amp; detailing van equipped with spot-free de-ionised water and onboard power.
+            </p>
+            <div class="mt-5 space-y-2 text-sm">
+              <p class="text-slate-200 font-semibold">
+                Opening Hours: <span class="font-normal text-slate-300" data-config="opening-hours">Mon–Sun: 8:00 AM – 7:00 PM</span>
+              </p>
+              <div class="pt-2 flex flex-wrap items-center gap-3">
+                <a
+                  id="footer-call-btn"
+                  href="tel:07700900452"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl bg-white text-slate-900 hover:bg-slate-100 text-sm font-semibold transition-colors whitespace-nowrap"
+                >
+                  <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span data-config="display-phone">Call 07700 900452</span>
+                </a>
+                <a
+                  id="footer-maps-link"
+                  href="https://maps.app.goo.gl/wo5RwAy9kzgs2YVRA"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-4 py-2.5 min-h-[44px] rounded-xl border border-slate-700 hover:border-slate-500 text-slate-200 hover:text-white text-sm font-medium transition-colors whitespace-nowrap"
+                >
+                  <span>Service Area Map</span>
+                  <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coverage Areas List -->
+          <div class="md:col-span-4">
+            <h3 class="font-display text-sm font-bold text-white tracking-wide">Areas We Cover</h3>
+            <ul id="coverage-list" class="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-sm text-slate-400">
+              <!-- Populated from CONFIG.COVERAGE_AREAS -->
+            </ul>
+          </div>
+
+          <!-- Quick Navigation -->
+          <div class="md:col-span-3">
+            <h3 class="font-display text-sm font-bold text-white tracking-wide">Quick Links</h3>
+            <ul class="mt-4 space-y-2 text-sm text-slate-400">
+              <li><a href="#packages" class="hover:text-white transition-colors">Valet Packages</a></li>
+              <li><a href="#services" class="hover:text-white transition-colors">Specialist Add-Ons</a></li>
+              <li><a href="#gallery" class="hover:text-white transition-colors">Recent Work</a></li>
+              <li><a href="#reviews" class="hover:text-white transition-colors">Customer Reviews</a></li>
+              <li><a href="#book-now" class="hover:text-white transition-colors">Instant Quote Form</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>&copy; <span id="current-year"></span> <span data-config="business-name">Apex Mobile Detailing UK</span>. All rights reserved.</p>
+          <p>Fully Insured Mobile Valeting &amp; Detailing &middot; UK</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FLOATING BOTTOM-RIGHT WHATSAPP BUTTON -->
+    <a
+      href="#"
+      data-whatsapp-default
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with us on WhatsApp"
+      class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#15803D] hover:bg-[#166534] text-white text-sm font-semibold shadow-lg transition-transform hover:scale-[1.03]"
+    >
+      <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.109.938 2.266.078.156.125.344.016.547-.094.203-.156.328-.313.5-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.313.156.531.234.609.375.078.141.078.813-.172 1.516z" />
+      </svg>
+      <span class="hidden sm:inline">WhatsApp Us</span>
+    </a>
+
+    <script>
+      /**
+       * ======================================================================
+       * EASY-TO-EDIT BUSINESS CONFIGURATION
+       * Update your business name, UK coverage area, phone/WhatsApp number,
+       * and £ GBP prices right here—everything on the page updates automatically.
+       * ======================================================================
+       */
+      const CONFIG = {
+        BUSINESS_NAME: "Apex Mobile Detailing UK",
+        CITY_AND_AREAS: "Guildford, Surrey & Surrounding Areas",
+        WHATSAPP_NUMBER: "+44 7700 900452", // Automatically strips '+' and spaces for wa.me links
+        DISPLAY_PHONE: "07700 900452",
+        OPENING_HOURS: "Mon–Sun: 8:00 AM – 7:00 PM",
+        MAPS_URL: "https://maps.app.goo.gl/wo5RwAy9kzgs2YVRA",
+        DEFAULT_THEME: "cobalt", // Options: 'cobalt' | 'emerald' | 'crimson' | 'obsidian'
+
+        COVERAGE_AREAS: [
+          "Guildford",
+          "Woking",
+          "Farnham",
+          "Godalming",
+          "Cobham",
+          "Epsom",
+          "Leatherhead",
+          "Camberley",
+          "Dorking",
+          "Surrey Hills & Villages",
+        ],
+
+        PACKAGES: [
+          {
+            id: "mini-valet",
+            name: "Mini Valet",
+            priceGBP: 45,
+            duration: "60–90 mins",
+            popular: false,
+            summary: "Ideal regular maintenance clean to keep bodywork glossy and the cabin fresh.",
+            features: [
+              "Safe snow foam pre-wash",
+              "Wheel & arch deep clean",
+              "Two-bucket contact wash & pure water rinse",
+              "Full interior vacuum & boot clear",
+              "Dashboard & trim wipe down",
+              "Interior & exterior glass polished",
+              "Satin tyre dressing",
+            ],
+          },
+          {
+            id: "full-valet",
+            name: "Full Valet",
+            priceGBP: 85,
+            duration: "2.5–3.5 hours",
+            popular: true,
+            summary: "Complete interior & exterior restoration bringing daily drivers back to showroom standard.",
+            features: [
+              "Everything included in Mini Valet",
+              "Deep seat & carpet shampoo / extraction",
+              "Leather deep clean & matte conditioning",
+              "Tar & iron fallout paint decontamination",
+              "Door shuts, sills & fuel flap detailed",
+              "Hand wax & sealant paint protection",
+            ],
+          },
+          {
+            id: "paint-ceramic",
+            name: "Deep Paint Enhancement & Ceramic Sealant",
+            priceGBP: 160,
+            duration: "4.5–6 hours",
+            popular: false,
+            summary: "Machine-polished gloss revival locked in with durable hydrophobic ceramic protection.",
+            features: [
+              "Multi-stage chemical decontamination",
+              "Full clay bar surface treatment",
+              "Single-stage machine gloss polish",
+              "IPA panel wipe for bare-paint bonding",
+              "12-month hydrophobic ceramic protection",
+              "Full interior refresh & glass sealant",
+            ],
+          },
+        ],
+
+        ADDONS: [
+          {
+            id: "pet-hair",
+            name: "Pet Hair Removal",
+            priceGBP: 15,
+            description: "Specialist rubber brush, compressed air & deep extraction for embedded dog hair.",
+          },
+          {
+            id: "mould-odour",
+            name: "Mould & Odour Sanitisation",
+            priceGBP: 25,
+            description: "Antibacterial steam & cabin fogging treatment to neutralise damp, smoke or spills.",
+          },
+          {
+            id: "engine-bay",
+            name: "Engine Bay Detail",
+            priceGBP: 25,
+            description: "Safe low-pressure degrease of plastics & hoses finished with a non-greasy OEM dressing.",
+          },
+          {
+            id: "headlight-restoration",
+            name: "Headlight Restoration",
+            priceGBP: 30,
+            description: "Multi-stage wet sand, machine clarity polish & UV sealant to remove cloudy yellowing.",
+          },
+        ],
+      };
+
+      // Theme palettes for the live top-bar color switcher
+      const THEMES = {
+        cobalt: {
+          primary: "#1D4ED8",
+          hover: "#1E40AF",
+          soft: "#EFF6FF",
+          border: "#BFDBFE",
+          text: "#1D4ED8",
+          ring: "rgba(29, 78, 216, 0.2)",
+        },
+        emerald: {
+          primary: "#047857",
+          hover: "#065F46",
+          soft: "#ECFDF5",
+          border: "#A7F3D0",
+          text: "#047857",
+          ring: "rgba(4, 120, 87, 0.2)",
+        },
+        crimson: {
+          primary: "#BE123C",
+          hover: "#9F1239",
+          soft: "#FFF1F2",
+          border: "#FECDD3",
+          text: "#BE123C",
+          ring: "rgba(190, 18, 60, 0.2)",
+        },
+        obsidian: {
+          primary: "#1E293B",
+          hover: "#0F172A",
+          soft: "#F1F5F9",
+          border: "#CBD5E1",
+          text: "#1E293B",
+          ring: "rgba(30, 41, 59, 0.2)",
+        },
+      };
+
+      // Helper: Strip '+', spaces, and non-digit characters cleanly for wa.me links
+      function getCleanWhatsAppNumber() {
+        return String(CONFIG.WHATSAPP_NUMBER).replace(/\D/g, "");
+      }
+
+      function buildWhatsAppUrl(message) {
+        const cleanNumber = getCleanWhatsAppNumber();
+        const encoded = encodeURIComponent(message);
+        return `https://wa.me/${cleanNumber}?text=${encoded}`;
+      }
+
+      function applyTheme(themeKey) {
+        const theme = THEMES[themeKey] || THEMES.cobalt;
+        const root = document.documentElement;
+        root.style.setProperty("--brand-primary", theme.primary);
+        root.style.setProperty("--brand-primary-hover", theme.hover);
+        root.style.setProperty("--brand-primary-soft", theme.soft);
+        root.style.setProperty("--brand-primary-border", theme.border);
+        root.style.setProperty("--brand-primary-text", theme.text);
+        root.style.setProperty("--brand-ring", theme.ring);
+
+        document.querySelectorAll("[data-theme-btn]").forEach((btn) => {
+          const isMatch = btn.getAttribute("data-theme-btn") === themeKey;
+          btn.setAttribute("aria-pressed", isMatch ? "true" : "false");
+        });
+
+        try {
+          localStorage.setItem("apex_detailing_theme", themeKey);
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+      }
+
+      function populateStaticConfigText() {
+        document.querySelectorAll('[data-config="business-name"]').forEach((el) => {
+          el.textContent = CONFIG.BUSINESS_NAME;
+        });
+
+        document.querySelectorAll('[data-config="city-area"]').forEach((el) => {
+          el.textContent = CONFIG.CITY_AND_AREAS;
+        });
+
+        document.querySelectorAll('[data-config="opening-hours"]').forEach((el) => {
+          el.textContent = CONFIG.OPENING_HOURS;
+        });
+
+        document.querySelectorAll('[data-config="display-phone"]').forEach((el) => {
+          el.textContent = `Call ${CONFIG.DISPLAY_PHONE}`;
+        });
+
+        const footerCallBtn = document.getElementById("footer-call-btn");
+        if (footerCallBtn) {
+          footerCallBtn.href = `tel:${CONFIG.DISPLAY_PHONE.replace(/\s+/g, "")}`;
+        }
+
+        const footerMapsLink = document.getElementById("footer-maps-link");
+        if (footerMapsLink && CONFIG.MAPS_URL) {
+          footerMapsLink.href = CONFIG.MAPS_URL;
+        }
+
+        const yearEl = document.getElementById("current-year");
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+
+        const defaultMsg = `Hi ${CONFIG.BUSINESS_NAME}, I'd like a quote for mobile car valeting in ${CONFIG.CITY_AND_AREAS}.`;
+        document.querySelectorAll("[data-whatsapp-default]").forEach((link) => {
+          link.href = buildWhatsAppUrl(defaultMsg);
+        });
+      }
+
+      function renderPackages() {
+        const grid = document.getElementById("packages-grid");
+        if (!grid) return;
+
+        grid.innerHTML = CONFIG.PACKAGES.map((pkg) => {
+          const pkgMsg = `Hi ${CONFIG.BUSINESS_NAME}, I'd like to book the ${pkg.name} (From £${pkg.priceGBP}). My car & postcode are: `;
+          const waUrl = buildWhatsAppUrl(pkgMsg);
+
+          const cardClasses = pkg.popular
+            ? "relative bg-white rounded-2xl border-2 brand-border p-7 sm:p-8 flex flex-col justify-between shadow-sm"
+            : "relative bg-white rounded-2xl border border-slate-200 p-7 sm:p-8 flex flex-col justify-between";
+
+          const popularBadge = pkg.popular
+            ? `<div class="mb-4 flex items-center justify-between gap-2">
+                 <span class="inline-flex items-center px-2.5 py-1 rounded-md brand-bg text-white text-xs font-semibold tracking-wide">Most Popular</span>
+                 <span class="text-xs font-medium text-slate-500 tabular-nums">${pkg.duration}</span>
+               </div>`
+            : `<div class="mb-4 flex items-center justify-between gap-2">
+                 <span class="text-xs font-semibold text-slate-500">Mobile Driveway Service</span>
+                 <span class="text-xs font-medium text-slate-500 tabular-nums">${pkg.duration}</span>
+               </div>`;
+
+          const featureList = pkg.features
+            .map(
+              (feat) => `
+              <li class="flex items-start gap-2.5 text-sm text-slate-700">
+                <svg class="w-4 h-4 brand-text shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+                <span>${feat}</span>
+              </li>`
+            )
+            .join("");
+
+          const btnClasses = pkg.popular
+            ? "brand-bg w-full inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[44px] rounded-xl text-white text-sm font-semibold shadow-sm whitespace-nowrap"
+            : "w-full inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[44px] rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition-colors whitespace-nowrap";
+
+          return `
+            <article class="${cardClasses}">
+              <div>
+                ${popularBadge}
+                <h3 class="font-display text-xl font-bold text-slate-900">${pkg.name}</h3>
+                <div class="mt-3 flex items-baseline gap-1.5">
+                  <span class="text-sm font-medium text-slate-500">From</span>
+                  <span class="font-display text-4xl font-extrabold tracking-tight text-slate-900 tabular-nums">&pound;${pkg.priceGBP}</span>
+                </div>
+                <p class="mt-3 text-sm text-slate-600 leading-relaxed">${pkg.summary}</p>
+                <ul class="mt-6 pt-6 border-t border-slate-100 space-y-3">
+                  ${featureList}
+                </ul>
+              </div>
+
+              <div class="mt-8 pt-2 space-y-2.5">
+                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="${btnClasses}">
+                  <span>Book This Package</span>
+                </a>
+                <button
+                  type="button"
+                  data-select-package="${pkg.id}"
+                  class="w-full py-2 text-xs font-semibold text-slate-600 hover:text-slate-900 transition-colors cursor-pointer"
+                >
+                  Select in instant quote form &darr;
+                </button>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        // Hook "Select in instant quote form" buttons
+        grid.querySelectorAll("[data-select-package]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const pkgId = btn.getAttribute("data-select-package");
+            const selectEl = document.getElementById("package-select");
+            if (selectEl && pkgId) {
+              selectEl.value = pkgId;
+              updateQuoteSummary();
+              document.getElementById("book-now")?.scrollIntoView({ behavior: "smooth" });
+              document.getElementById("full-name")?.focus();
+            }
+          });
+        });
+      }
+
+      function renderAddons() {
+        const grid = document.getElementById("addons-grid");
+        if (!grid) return;
+
+        grid.innerHTML = CONFIG.ADDONS.map((addon) => {
+          return `
+            <article class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 flex flex-col justify-between hover:border-slate-300 transition-colors">
+              <div>
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 class="font-display text-base font-bold text-slate-900">${addon.name}</h3>
+                  <span class="font-display text-lg font-extrabold brand-text tabular-nums shrink-0">&pound;${addon.priceGBP}</span>
+                </div>
+                <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">${addon.description}</p>
+              </div>
+              <div class="mt-5 pt-4 border-t border-slate-200/80 flex items-center justify-between gap-2">
+                <button
+                  type="button"
+                  data-toggle-addon="${addon.id}"
+                  class="text-xs font-semibold brand-text hover:underline cursor-pointer"
+                >
+                  + Add to quote
+                </button>
+                <a
+                  href="${buildWhatsAppUrl(`Hi ${CONFIG.BUSINESS_NAME}, I'd like to enquire about adding ${addon.name} (£${addon.priceGBP}) to a valet.`)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-xs font-medium text-slate-500 hover:text-slate-900"
+                >
+                  Ask on WhatsApp
+                </a>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        grid.querySelectorAll("[data-toggle-addon]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const addonId = btn.getAttribute("data-toggle-addon");
+            const checkbox = document.querySelector(`input[name="addon"][value="${addonId}"]`);
+            if (checkbox) {
+              checkbox.checked = true;
+              updateQuoteSummary();
+              document.getElementById("book-now")?.scrollIntoView({ behavior: "smooth" });
+            }
+          });
+        });
+      }
+
+      function renderCoverageAreas() {
+        const list = document.getElementById("coverage-list");
+        if (!list) return;
+        list.innerHTML = CONFIG.COVERAGE_AREAS.map(
+          (area) => `<li class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-slate-500 shrink-0" aria-hidden="true"></span><span>${area}</span></li>`
+        ).join("");
+      }
+
+      function renderBookingFormOptions() {
+        const selectEl = document.getElementById("package-select");
+        if (selectEl) {
+          selectEl.innerHTML = CONFIG.PACKAGES.map(
+            (pkg) =>
+              `<option value="${pkg.id}" ${pkg.popular ? "selected" : ""}>${pkg.name} — From £${pkg.priceGBP}</option>`
+          ).join("");
+          selectEl.addEventListener("change", updateQuoteSummary);
+        }
+
+        const addonContainer = document.getElementById("addon-checkboxes");
+        if (addonContainer) {
+          addonContainer.innerHTML = CONFIG.ADDONS.map(
+            (addon) => `
+            <label class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl border border-slate-200 hover:border-slate-300 bg-slate-50/50 cursor-pointer text-sm">
+              <span class="flex items-center gap-2.5 min-w-0">
+                <input type="checkbox" name="addon" value="${addon.id}" class="w-4 h-4 rounded border-slate-300 accent-[#1D4ED8]" />
+                <span class="font-medium text-slate-800 truncate">${addon.name}</span>
+              </span>
+              <span class="font-semibold text-slate-700 tabular-nums shrink-0">+&pound;${addon.priceGBP}</span>
+            </label>`
+          ).join("");
+
+          addonContainer.querySelectorAll('input[name="addon"]').forEach((cb) => {
+            cb.addEventListener("change", updateQuoteSummary);
+          });
+        }
+
+        updateQuoteSummary();
+      }
+
+      function getSelectedPackageAndAddons() {
+        const selectEl = document.getElementById("package-select");
+        const pkgId = selectEl ? selectEl.value : CONFIG.PACKAGES[0].id;
+        const selectedPkg = CONFIG.PACKAGES.find((p) => p.id === pkgId) || CONFIG.PACKAGES[0];
+
+        const selectedAddonIds = Array.from(document.querySelectorAll('input[name="addon"]:checked')).map(
+          (cb) => cb.value
+        );
+        const selectedAddons = CONFIG.ADDONS.filter((a) => selectedAddonIds.includes(a.id));
+
+        const total =
+          selectedPkg.priceGBP + selectedAddons.reduce((sum, item) => sum + item.priceGBP, 0);
+
+        return { selectedPkg, selectedAddons, total };
+      }
+
+      function updateQuoteSummary() {
+        const { selectedPkg, selectedAddons, total } = getSelectedPackageAndAddons();
+        const totalEl = document.getElementById("quote-total-display");
+        const breakdownEl = document.getElementById("quote-breakdown");
+
+        if (totalEl) {
+          totalEl.innerHTML = `From &pound;${total}`;
+        }
+
+        if (breakdownEl) {
+          const rows = [
+            `<div class="flex items-center justify-between">
+              <span class="font-medium text-slate-800">${selectedPkg.name}</span>
+              <span class="tabular-nums font-semibold text-slate-900">&pound;${selectedPkg.priceGBP}</span>
+            </div>`,
+            ...selectedAddons.map(
+              (a) => `
+              <div class="flex items-center justify-between">
+                <span>+ ${a.name}</span>
+                <span class="tabular-nums font-medium text-slate-700">&pound;${a.priceGBP}</span>
+              </div>`
+            ),
+          ];
+          breakdownEl.innerHTML = rows.join("");
+        }
+      }
+
+      function setupBookingForm() {
+        const form = document.getElementById("booking-form");
+        if (!form) return;
+
+        const nameInput = document.getElementById("full-name");
+        const carInput = document.getElementById("car-model");
+        const postcodeInput = document.getElementById("postcode");
+        const dayInput = document.getElementById("preferred-day");
+
+        const errName = document.getElementById("error-full-name");
+        const errCar = document.getElementById("error-car-model");
+        const errPostcode = document.getElementById("error-postcode");
+
+        const confirmationBox = document.getElementById("booking-confirmation");
+        const directLink = document.getElementById("direct-whatsapp-link");
+        const copyBtn = document.getElementById("copy-quote-btn");
+
+        let lastFormattedMessage = "";
+
+        [nameInput, carInput, postcodeInput].forEach((input) => {
+          input.addEventListener("input", () => {
+            input.classList.remove("border-rose-500");
+          });
+        });
+
+        form.addEventListener("submit", (event) => {
+          event.preventDefault();
+
+          const fullName = nameInput.value.trim();
+          const carModel = carInput.value.trim();
+          const postcode = postcodeInput.value.trim();
+          const preferredDay = dayInput.value;
+
+          let valid = true;
+
+          if (!fullName) {
+            errName.classList.remove("hidden");
+            nameInput.classList.add("border-rose-500");
+            valid = false;
+          } else {
+            errName.classList.add("hidden");
+            nameInput.classList.remove("border-rose-500");
+          }
+
+          if (!carModel) {
+            errCar.classList.remove("hidden");
+            carInput.classList.add("border-rose-500");
+            valid = false;
+          } else {
+            errCar.classList.add("hidden");
+            carInput.classList.remove("border-rose-500");
+          }
+
+          if (!postcode) {
+            errPostcode.classList.remove("hidden");
+            postcodeInput.classList.add("border-rose-500");
+            valid = false;
+          } else {
+            errPostcode.classList.add("hidden");
+            postcodeInput.classList.remove("border-rose-500");
+          }
+
+          if (!valid) {
+            return;
+          }
+
+          const { selectedPkg, selectedAddons, total } = getSelectedPackageAndAddons();
+          const addonText =
+            selectedAddons.length > 0
+              ? selectedAddons.map((a) => `${a.name} (£${a.priceGBP})`).join(", ")
+              : "None";
+
+          lastFormattedMessage = [
+            `Hello ${CONFIG.BUSINESS_NAME}, I'd like to request a mobile detailing booking:`,
+            ``,
+            `Name: ${fullName}`,
+            `Vehicle: ${carModel}`,
+            `Postcode / Area: ${postcode}`,
+            `Package: ${selectedPkg.name} (From £${selectedPkg.priceGBP})`,
+            `Add-Ons: ${addonText}`,
+            `Preferred Day: ${preferredDay}`,
+            `Estimated Total: From £${total}`,
+          ].join("\n");
+
+          const whatsappUrl = buildWhatsAppUrl(lastFormattedMessage);
+
+          if (directLink) {
+            directLink.href = whatsappUrl;
+          }
+          if (confirmationBox) {
+            confirmationBox.classList.remove("hidden");
+          }
+
+          // Open WhatsApp directly via a clean anchor navigation
+          const tempAnchor = document.createElement("a");
+          tempAnchor.href = whatsappUrl;
+          tempAnchor.target = "_blank";
+          tempAnchor.rel = "noopener noreferrer";
+          document.body.appendChild(tempAnchor);
+          tempAnchor.click();
+          document.body.removeChild(tempAnchor);
+        });
+
+        if (copyBtn) {
+          copyBtn.addEventListener("click", async () => {
+            if (!lastFormattedMessage) return;
+            try {
+              await navigator.clipboard.writeText(lastFormattedMessage);
+              const original = copyBtn.textContent;
+              copyBtn.textContent = "Copied!";
+              setTimeout(() => {
+                copyBtn.textContent = original;
+              }, 2000);
+            } catch (e) {
+              // Clipboard unavailable
+            }
+          });
+        }
+      }
+
+      function setupNavigationAndThemeSwitcher() {
+        document.querySelectorAll("[data-theme-btn]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const key = btn.getAttribute("data-theme-btn");
+            if (key) applyTheme(key);
+          });
+        });
+
+        let savedTheme = CONFIG.DEFAULT_THEME;
+        try {
+          const stored = localStorage.getItem("apex_detailing_theme");
+          if (stored && THEMES[stored]) savedTheme = stored;
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+        applyTheme(savedTheme);
+
+        const menuToggle = document.getElementById("mobile-menu-toggle");
+        const menuPanel = document.getElementById("mobile-nav-panel");
+        const iconOpen = document.getElementById("menu-icon-open");
+        const iconClose = document.getElementById("menu-icon-close");
+
+        if (menuToggle && menuPanel) {
+          const toggleMenu = (forceClose = false) => {
+            const isOpen = !menuPanel.classList.contains("hidden");
+            const shouldOpen = forceClose ? false : !isOpen;
+            menuPanel.classList.toggle("hidden", !shouldOpen);
+            menuToggle.setAttribute("aria-expanded", shouldOpen ? "true" : "false");
+            iconOpen.classList.toggle("hidden", shouldOpen);
+            iconClose.classList.toggle("hidden", !shouldOpen);
+          };
+
+          menuToggle.addEventListener("click", () => toggleMenu(false));
+          menuPanel.querySelectorAll(".mobile-nav-link").forEach((link) => {
+            link.addEventListener("click", () => toggleMenu(true));
+          });
+        }
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        populateStaticConfigText();
+        renderPackages();
+        renderAddons();
+        renderCoverageAreas();
+        renderBookingFormOptions();
+        setupBookingForm();
+        setupNavigationAndThemeSwitcher();
+      });
+    </script>
+  </body>
+</html>
